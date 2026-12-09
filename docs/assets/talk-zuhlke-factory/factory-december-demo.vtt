@@ -1,0 +1,277 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:05.136
+This is Factory. AI agents take a GitHub issue to a reviewed
+change.
+
+2
+00:00:05.436 --> 00:00:11.748
+In this recording, Claude Code operates Factory at my request.
+We call it the AI Simulated User.
+
+3
+00:00:12.948 --> 00:00:15.252
+Step one: import the issue.
+
+4
+00:00:17.548 --> 00:00:23.572
+The request is a GitHub issue for TaskFlow, a small demo app:
+mark the tasks that matter most.
+
+5
+00:00:44.848 --> 00:00:48.472
+The AI Simulated User imports the issue into Factory.
+
+6
+00:00:52.348 --> 00:00:57.556
+All paid steps on this work item share one budget: five dollars,
+which I approved.
+
+7
+00:01:03.048 --> 00:01:05.976
+The budget is approved. Nothing runs yet.
+
+8
+00:01:11.048 --> 00:01:12.920
+Step two: triage.
+
+9
+00:01:15.648 --> 00:01:20.184
+A triage agent reads the issue and the code, and asks what is
+unclear.
+
+10
+00:01:27.248 --> 00:01:32.384
+Every paid step shows its maximum cost first. This one: twenty
+cents.
+
+11
+00:01:35.848 --> 00:01:38.536
+Confirmed. The waiting time is cut.
+
+12
+00:01:40.148 --> 00:01:42.020
+Triage has one question.
+
+13
+00:01:46.948 --> 00:01:50.404
+It shows each option with its trade-offs, and recommends one.
+
+14
+00:01:57.148 --> 00:02:01.108
+But the recommended option fixes a bug that main has already
+fixed.
+
+15
+00:02:06.948 --> 00:02:12.324
+So the AI Simulated User writes its own answer: keep this change
+about priority only.
+
+16
+00:02:21.948 --> 00:02:24.012
+The answer goes back to triage.
+
+17
+00:02:27.748 --> 00:02:31.444
+Triage updates the work request. This is revision two.
+
+18
+00:02:40.148 --> 00:02:43.148
+Before approval, every requirement is read.
+
+19
+00:02:49.348 --> 00:02:56.476
+This one would change how the API sorts tasks, also by due date.
+The issue says due dates must work as they do today.
+
+20
+00:02:56.776 --> 00:03:01.408
+So the AI Simulated User asks triage to sort only the lists on
+the page.
+
+21
+00:03:13.748 --> 00:03:15.620
+Sent.
+
+22
+00:03:18.948 --> 00:03:22.620
+Revision three. The API order stays as it is.
+
+23
+00:03:31.748 --> 00:03:34.460
+Step three: design before code.
+
+24
+00:03:36.348 --> 00:03:41.004
+The change touches the page, so Factory asks for a mockup before
+any code.
+
+25
+00:03:53.948 --> 00:03:58.100
+A design agent draws one HTML mockup from the work request.
+
+26
+00:04:02.848 --> 00:04:05.392
+Maximum cost: fifty cents.
+
+27
+00:04:11.348 --> 00:04:13.220
+Waiting time cut.
+
+28
+00:04:15.848 --> 00:04:17.720
+The mockup is saved.
+
+29
+00:04:24.448 --> 00:04:26.896
+The mockup shows each state of the page.
+
+30
+00:04:35.548 --> 00:04:41.092
+High priority stands out by a marker, bold text and a border,
+not only by colour.
+
+31
+00:04:50.048 --> 00:04:51.920
+The design is approved.
+
+32
+00:05:00.348 --> 00:05:02.220
+Back to the work request.
+
+33
+00:05:14.648 --> 00:05:20.456
+All ten requirements fit the allowed files. Each one has an
+automated check, or a human review.
+
+34
+00:05:30.648 --> 00:05:33.936
+The work request is approved. Still no code.
+
+35
+00:05:41.348 --> 00:05:44.636
+Step four: acceptance tests, before code.
+
+36
+00:05:46.448 --> 00:05:51.032
+A separate QA agent writes acceptance tests from the approved
+requirements.
+
+37
+00:05:54.848 --> 00:05:57.392
+Maximum cost: fifty cents.
+
+38
+00:06:03.248 --> 00:06:06.296
+It also checks that the tests fail on today's code.
+
+39
+00:06:07.948 --> 00:06:11.596
+Fourteen tests. All of them fail today, as they should.
+
+40
+00:06:22.348 --> 00:06:27.172
+Each test is shown as a Given, When, Then scenario, under its
+requirement.
+
+41
+00:06:36.548 --> 00:06:40.436
+The AI Simulated User read every test and its assertions.
+
+42
+00:06:46.048 --> 00:06:48.400
+All fourteen match their requirements.
+
+43
+00:06:49.348 --> 00:06:53.236
+Three requirements are about the page. They stay with human
+review.
+
+44
+00:07:06.248 --> 00:07:10.664
+The test set is approved. The coding agent cannot change these
+tests.
+
+45
+00:07:16.681 --> 00:07:21.385
+Step five: coding, checks, QA and an AI Judge.
+
+46
+00:07:23.185 --> 00:07:25.057
+Now the code.
+
+47
+00:07:38.985 --> 00:07:41.553
+The approved tests are a protected check.
+
+48
+00:07:48.785 --> 00:07:55.145
+One loop: coding, the checks, QA, and the Judge. Maximum cost:
+two dollars.
+
+49
+00:07:59.985 --> 00:08:03.561
+The loop runs for about four minutes. That time is cut.
+
+50
+00:08:08.752 --> 00:08:10.744
+Step six: the review.
+
+51
+00:08:13.352 --> 00:08:15.224
+Factory stops for review.
+
+52
+00:08:27.052 --> 00:08:32.092
+QA reports ten of ten requirements met. The Judge has three low
+findings.
+
+53
+00:08:39.952 --> 00:08:43.720
+The review page explains the change. All checks are green.
+
+54
+00:08:46.752 --> 00:08:50.496
+This review is recorded as an agent review, not as mine.
+
+55
+00:08:59.152 --> 00:09:02.296
+Seven requirements are covered by passing checks.
+
+56
+00:09:22.552 --> 00:09:27.016
+But QA did not test a failed save, or the order of the Completed
+list.
+
+57
+00:09:28.352 --> 00:09:33.488
+So the AI Simulated User tested them outside Factory, and wrote
+down the evidence.
+
+58
+00:09:49.852 --> 00:09:55.420
+Here, the save fails on purpose. The page names the task and
+keeps the old priority.
+
+59
+00:09:57.020 --> 00:09:58.892
+Then it gives four scores.
+
+60
+00:10:19.520 --> 00:10:21.392
+It recommends approval.
+
+61
+00:10:29.420 --> 00:10:33.764
+But Factory blocks it. Only the owner can sign off the human
+checks.
+
+62
+00:10:45.820 --> 00:10:50.620
+So the review stays pending. I verify the last three checks, and
+I decide.
+
+63
+00:10:53.454 --> 00:10:58.134
+Total cost: twenty-five cents. No pull request opens without me.
